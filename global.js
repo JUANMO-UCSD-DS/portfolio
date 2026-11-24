@@ -92,6 +92,12 @@ export function renderProjects(projects,containerElement,headinglevels='h2'){
             <img src="${project.image}" alt="${project.title}">
             <div>
             <p>${project.description}</p>
+            ${project.url ? `<p>
+                <a href="${project.url}" target="_blank" rel="noopener noreferrer">
+                    project link
+                </a>
+            </p>
+        ` : ''}
             <p class="project-year">${project.year}</p>
             </div>
         `;

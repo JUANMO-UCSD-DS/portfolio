@@ -1,16 +1,18 @@
 [
     {
-        "title": "Lorem ipsum dolor sit.",
+        "title": "Bikewatching geospatial visualizations",
         "year":"2026",
-        "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-        "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero tenetur placeat atque eaque error unde sapiente, voluptatem perspiciatis eveniet est? Aut alias facere laborum accusantium aperiam possimus esse consequatur aliquid."
+        "image": "../images/projects_img/bikewatching.png",
+        "description": "An interactive map of Bluebikes traffic in Boston and Cambridge. Explore station activity and the balance of arrivals and departures using a time slider.",
+        "url": "https://juanmo-ucsd-ds.github.io/bikewatching/"
     },
     {
-        "title": "Nemo consectetur consequuntur eos.",
+        "title": "living conditions and development changed across countries ",
         "year":"2026",
         "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-        "description": "Officia atque inventore enim nisi sequi ex velit eos cumque fuga doloremque qui incidunt ea labore ducimus assumenda, error consequatur aliquam, hic ipsa perspiciatis molestias. Facilis ut vitae laboriosam pariatur."
-    },
+        "description": "This project is a static data-visualization dashboard built with D3 that explores how living conditions and development have changed across countries from 1960 to 2020.",
+        "url": "https://juanmo-ucsd-ds.github.io/living-conditions/"
+    }
     {
         "title": "Sit quod maiores rem.",
         "year":"2025",

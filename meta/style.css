@@ -114,3 +114,72 @@ animation: marching-ants 2s linear infinite;
 circle.selected {
   fill: #ff6b6b;
 }
+
+#commit-progress {
+  display: block;
+  width: 100%;
+  margin: 0.5rem 0;
+}
+
+#commit-time {
+  display: block;
+  margin: 0.5rem 0;
+  text-align: right;
+}
+
+circle {
+  @starting-style {
+    r:0;
+  }
+}
+
+#files {
+display: grid;
+row-gap: 1em;
+grid-template-columns: 1fr 4fr;
+> div {
+grid-column: 1 / -1;
+display: grid;
+grid-template-columns: subgrid;
+}
+dt {
+grid-column: 1;
+}
+dd {
+grid-column: 2;
+display: flex;
+flex-wrap: wrap;
+align-items: start;
+align-content: start;
+gap: 0.5em;
+padding-top: 0.6em;
+margin-left:0;
+}
+}
+
+.loc{
+  display: flex;
+  width: 0.5em;
+  aspect-ratio: 1;
+  background: var(--color);
+  border-radius: 50%;
+}
+
+#scrolly-1 {
+position: relative;
+display: flex;
+gap: 1rem;
+> * {
+flex: 1;
+}
+}
+#scatter-story {
+position: relative;
+}
+#scatter-plot {
+position: sticky;
+top: 0;
+left: 0;
+bottom: auto;
+height: 50vh;
+}
