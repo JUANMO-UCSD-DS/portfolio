@@ -1,23 +1,24 @@
 [
     {
+        "title": "steam review recommendation prediction",
+        "year":"2026",
+        "image": "https://vis-society.github.io/labs/2/images/empty.svg",
+        "description": "Predicts Steam game recommendations from review text and compares machine learning models using balanced error rate.",
+        "url": "../images/projects_img/steam_review.png"
+    },
+    {
+        "title": "living conditions and development changed across countries ",
+        "year":"2026",
+        "image": "../images/projects_img/living_conditions.png",
+        "description": "This project is a static data-visualization dashboard built with D3 that explores how living conditions and development have changed across countries from 1960 to 2020.",
+        "url": "https://juanmo-ucsd-ds.github.io/living-conditions/"
+    },
+    {
         "title": "Bikewatching geospatial visualizations",
         "year":"2026",
         "image": "../images/projects_img/bikewatching.png",
         "description": "An interactive map of Bluebikes traffic in Boston and Cambridge. Explore station activity and the balance of arrivals and departures using a time slider.",
         "url": "https://juanmo-ucsd-ds.github.io/bikewatching/"
-    },
-    {
-        "title": "living conditions and development changed across countries ",
-        "year":"2026",
-        "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-        "description": "This project is a static data-visualization dashboard built with D3 that explores how living conditions and development have changed across countries from 1960 to 2020.",
-        "url": "https://juanmo-ucsd-ds.github.io/living-conditions/"
-    }
-    {
-        "title": "Sit quod maiores rem.",
-        "year":"2025",
-        "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-        "description": "Ipsam numquam odit dicta voluptate totam facere animi officia, molestiae enim atque quos reprehenderit voluptas, quam eveniet vel aliquam? Ullam quaerat beatae, dolore quis ab consectetur fugit dolorem eos delectus?"
     },
     {
         "title": "Tempora harum atque maiores.",
