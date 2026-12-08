@@ -2,16 +2,16 @@
     {
         "title": "steam review recommendation prediction",
         "year":"2026",
-        "image": "https://vis-society.github.io/labs/2/images/empty.svg",
+        "image": "../images/projects_img/steam_review.png",
         "description": "Predicts Steam game recommendations from review text and compares machine learning models using balanced error rate.",
-        "url": "../images/projects_img/steam_review.png"
+        "url": "https://github.com/JUANMO-UCSD-DS/steam-review-recommendation-prediction"
     },
     {
         "title": "living conditions and development changed across countries ",
         "year":"2026",
         "image": "../images/projects_img/living_conditions.png",
         "description": "This project is a static data-visualization dashboard built with D3 that explores how living conditions and development have changed across countries from 1960 to 2020.",
-        "url": "https://juanmo-ucsd-ds.github.io/living-conditions/"
+        "url": "https://juanmo-ucsd-ds.github.io/living_condition_worldwide/#internet"
     },
     {
         "title": "Bikewatching geospatial visualizations",
